@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Add Available Animals for Adoption</title>
+    <script src="./js/animal.js"></script>
+    <link rel="stylesheet" href="add_animal.css">
+</head>
+
+<body>
+
+    <nav class="simple-nav">
+        <div class="brand">
+            <img src="images/paw.png" class="brand-icon" alt="logo">
+            <span class="brand-text">Animal Adoption Centre</span>
+        </div>
+
+        <div class="search-box">
+            <input type="text" id="search-input" name="search-value" placeholder="Search..." onkeydown="enterGoHome(event)" />
+            <button onclick="">
+                <img src="images/pawprint.png" alt="Search">
+            </button>
+        </div>
+
+        <ul class="nav-links">
+            <li>
+                <a href="animal.html" class="nav-item" style="margin-right:20px">
+                    <img src="images/pet-shelter.png" class="nav-icon" alt="home">
+                    <span style="font-size: 20px;">Home</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="add_animal.html" class="nav-item active">
+                    <img src="images/pet-care.png" class="nav-icon" alt="add">
+                    <span style="font-size: 20px;">Add Animal</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+
+    <form id="insertForm" method="post" onsubmit="addAnimalData();return false">
+
+        <h1 id="form-title">Insert An Animal Information</h1><br>
+
+        <div id="form-frame">
+
+            <div class="form-row">
+                <label for="animal-name-tb">Animal Name</label>
+                <input type="text" id="animal-name-tb" class="input-block" name="animal_name" required>
+            </div>
+
+            <div class="form-row">
+                <label for="animal-species-tb">Animal Species</label>
+                <select id="animal-species-tb" class="input-block" name="animal_species" required>
+                    <option value="1">Dog</option>
+                    <option value="2">Cat</option>
+                    <option value="3">Bird</option>
+                    <option value="4">Fish</option>
+                    <option value="5">Rabbit</option>
+                    <option value="6">Snake</option>
+                    <option value="7">Turtle</option>
+                    <option value="8">Whale</option>
+                    <option value="9">Hamster</option>
+                    <option value="10">Tiger</option>
+                    <option value="11">Others</option>
+                </select>
+            </div>
+
+            <div class="form-row">
+                <label>Animal Age</label>
+
+                <div class="field-col">
+                    <div style="display:flex; gap:10px; align-items:center;">
+                        <input type="number" id="age-year" name="age_year" class="input-block" min="0" step="1"
+                            placeholder="Years" required>
+
+                        <span>year(s)</span>
+
+                        <input type="number" id="age-month" name="age_month" class="input-block" min="0" max="11"
+                            step="1" placeholder="Months" required>
+
+                        <span>month(s)</span>
+                    </div>
+                </div>
+            </div>
+
+            <br>
+
+            <div class="form-row">
+                <label for="animal-breed-tb">Animal Breed</label>
+                <input type="text" id="animal-breed-tb" class="input-block" name="animal_breed" required>
+            </div>
+
+            <div class="form-row">
+                <label for="animal-gender-tb">Animal Gender</label>
+                <select id="animal-gender-tb" class="input-block" name="animal_gender" required>
+                    <option value="Male">Male</option>
+                    <option value="Female">Female</option>
+                </select>
+            </div>
+
+            <div class="form-row">
+                <label for="animal-adoption-status">Animal Adoption Status</label>
+                <select id="animal-adoption-status" class="input-block" name="adoption_status" required>
+                    <option value="Available">Available</option>
+                    <option value="Reserved">Reserved</option>
+                    <option value="Adopted">Adopted</option>
+                </select>
+            </div>
+
+            <div class="form-row">
+                <label for="animal-image">Animal Image URL</label>
+                <input type="text" id="animal-image" name="animal_image" class="input-block" required>
+            </div>
+
+            <div class="form-row">
+                <label for="description">Personality/Temperament Description</label>
+                <textarea id="description" class="input-block" name="personality_description" required></textarea>
+            </div>
+
+            <div class="btn-row">
+                <button type="submit" class="input-block">Add Animal</button>
+            </div>
+
+        </div>
+
+    </form>
+</body>
+
+</html>

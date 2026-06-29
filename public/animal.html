@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Animals adoption</title>
+    <link rel="stylesheet" href="animal.css">
+    <script src="./js/animal.js"></script>
+</head>
+
+<body onload="initAnimalHome()">
+
+    <nav class="simple-nav">
+        <div class="brand">
+            <img src="images/paw.png" class="brand-icon" alt="logo">
+            <span class="brand-text">Animal Adoption Centre</span>
+        </div>
+
+        <div class="search-box">
+            <input type="text" id="search-input" name="search-value" placeholder="Search..." onkeydown="enter(event)"/>
+            <button onclick="searchAnimal()">
+                <img src="images/pawprint.png" alt="Search">
+            </button>
+        </div>
+
+        <ul class="nav-links">
+            <li>
+                <a href="animal.html" class="nav-item active" style="margin-right:20px">
+                    <img src="images/pet-shelter.png" class="nav-icon" alt="home">
+                    <span style="font-size: 20px;">Home</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="add_animal.html" class="nav-item">
+                    <img src="images/pet-care.png" class="nav-icon" alt="add">
+                    <span style="font-size: 20px;">Add Animal</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    
+    <h1 class="main-heading" id="search-heading">Animals List</h1>
+    <div id="card-container">
+    </div>
+</body>
+
+</html>

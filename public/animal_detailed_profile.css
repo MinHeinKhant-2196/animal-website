@@ -1,0 +1,175 @@
+body{
+  position:relative;
+  margin-top:20px;
+  margin-bottom:150px;
+  min-width:1200px;
+  overflow-x:auto;
+  animation:fadeIn 0.2s ease;
+}
+
+@keyframes fadeIn{
+  from{opacity:0;transform:translateY(10px);}
+  to{opacity:1;transform:translateY(0);}
+}
+
+.simple-nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:#fff;
+  padding:10px 22px;
+  border-radius:16px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.15);
+  width:1130px;
+  margin:0 auto;
+  position:sticky;
+  top:0;
+  z-index:1000;
+}
+
+
+.brand{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.brand-icon{
+  width:38px;
+  height:38px;
+}
+
+.brand-text{
+  font-size:20px;
+  font-weight:700;
+  color:#1e3a8a;
+}
+
+.search-box{
+  display:flex;
+  width:400px;
+  border-radius:18px;
+  overflow:hidden;
+  box-shadow:5px 4px 10px rgba(0,0,0,0.25);
+}
+
+.search-box input{
+  flex:1;
+  font-size:16px;
+  padding-left:18px;
+  border:none;
+  outline:none;
+}
+
+.search-box button{
+  height:46px;
+  background:rgb(124,236,236);
+  border:none;
+  width:70px;
+  cursor:pointer;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.search-box button img{
+  width:30px;
+  height:30px;
+}
+
+.search-box button:hover{
+  background-color:#f5a623;
+}
+
+.nav-links{
+  list-style:none;
+  display:flex;
+  gap:22px;
+  margin:0;
+  padding:0;
+}
+
+.nav-item{
+  position: relative;
+  display:flex;
+  align-items:center;
+  gap:8px;
+  text-decoration:none;
+  font-size:16px;
+  font-weight:600;
+  color: #333;
+  padding-bottom: 6px;
+}
+
+.nav-item::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 3px;
+  background-color: #b9b6f6;
+  transition: width 0.4s ease;
+}
+
+.nav-item:hover::after {
+  width: 100%;
+}
+
+.nav-item.active::after {
+  width: 100%;
+}
+
+.nav-icon{
+  width:34px;
+  height:34px;
+}
+
+#detail-body{
+  width:1130px;
+  margin:80px auto 0;
+}
+
+#whole-frame{
+  width:1130px;
+  display:flex;
+  gap:110px;
+  align-items:center;
+}
+
+.image-frame{
+  width:440px;
+  height:370px;
+  margin-left:130px;
+  overflow:hidden;
+  border-radius:25px;
+  box-shadow:5px 4px 15px rgba(0,0,0,0.25);
+}
+
+#detail-image{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+}
+
+.text-frame{
+  flex:1;
+  line-height:1.05;
+}
+
+h1{
+  font-size:60px;
+  color:rgb(10,38,123);
+  margin:0 0 28px 0;
+}
+
+p{
+  font-size:20px;
+  color:rgb(0,75,75);
+  margin:0 0 18px 0;
+}
+
+a{
+  text-decoration:none;
+}
